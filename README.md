@@ -52,6 +52,7 @@
 | [0053-maximum-subarray](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0064-minimum-path-sum) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -80,6 +81,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0053-maximum-subarray) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0912-sort-an-array) |
 ## Sorting
@@ -205,6 +207,7 @@
 | [0101-symmetric-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0226-invert-binary-tree) |
@@ -227,6 +230,7 @@
 | [0101-symmetric-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0226-invert-binary-tree) |
@@ -264,6 +268,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0098-validate-binary-search-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0700-search-in-a-binary-search-tree) |
 ## Ternary Search
