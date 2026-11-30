@@ -53,6 +53,7 @@
 | [0053-maximum-subarray](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0064-minimum-path-sum) |
+| [0084-largest-rectangle-in-histogram](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0136-single-number) |
@@ -170,6 +171,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0145-binary-tree-postorder-traversal) |
@@ -177,6 +179,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0084-largest-rectangle-in-histogram) |
 ## Sliding Window
 |  |
 | ------- |
@@ -289,4 +292,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0287-find-the-duplicate-number) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
