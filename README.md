@@ -63,6 +63,7 @@
 | [0219-contains-duplicate-ii](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0287-find-the-duplicate-number) |
+| [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0560-subarray-sum-equals-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0875-koko-eating-bananas) |
@@ -78,6 +79,7 @@
 | [0169-majority-element](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0219-contains-duplicate-ii) |
+| [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0560-subarray-sum-equals-k) |
 ## Divide and Conquer
 |  |
@@ -175,11 +177,13 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0145-binary-tree-postorder-traversal) |
+| [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0084-largest-rectangle-in-histogram) |
+| [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
 ## Sliding Window
 |  |
 | ------- |
