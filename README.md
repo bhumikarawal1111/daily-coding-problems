@@ -64,6 +64,7 @@
 | [0238-product-of-array-except-self](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0287-find-the-duplicate-number) |
 | [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
+| [0540-single-element-in-a-sorted-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0560-subarray-sum-equals-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0875-koko-eating-bananas) |
@@ -130,6 +131,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0287-find-the-duplicate-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0875-koko-eating-bananas) |
 ## Prefix Sum
