@@ -71,6 +71,7 @@
 | [0875-koko-eating-bananas](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0973-k-closest-points-to-origin) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1929-concatenation-of-array) |
@@ -102,6 +103,7 @@
 | [0217-contains-duplicate](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0217-contains-duplicate) |
 | [0912-sort-an-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0973-k-closest-points-to-origin) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Counting
 |  |
 | ------- |
@@ -138,6 +140,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0875-koko-eating-bananas) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -155,6 +158,7 @@
 | ------- |
 | [0912-sort-an-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0973-k-closest-points-to-origin) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Merge Sort
 |  |
 | ------- |
@@ -201,6 +205,7 @@
 | [0048-rotate-image](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0064-minimum-path-sum) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## String
 |  |
 | ------- |
