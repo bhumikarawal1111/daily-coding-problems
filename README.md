@@ -81,6 +81,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1929-concatenation-of-array) |
+| [2073-time-needed-to-buy-tickets](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/2073-time-needed-to-buy-tickets) |
 ## Hash Table
 |  |
 | ------- |
@@ -164,6 +165,7 @@
 | [0054-spiral-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0054-spiral-matrix) |
 | [1920-build-array-from-permutation](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1929-concatenation-of-array) |
+| [2073-time-needed-to-buy-tickets](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/2073-time-needed-to-buy-tickets) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -352,6 +354,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0225-implement-stack-using-queues) |
 | [0239-sliding-window-maximum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0239-sliding-window-maximum) |
+| [2073-time-needed-to-buy-tickets](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/2073-time-needed-to-buy-tickets) |
 ## Monotonic Queue
 |  |
 | ------- |
