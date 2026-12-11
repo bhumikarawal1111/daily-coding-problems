@@ -1,40 +1,46 @@
-class Pair{
-    int val;
-    int minVal;
-    Pair(int val, int minVal){
-        this.val = val;
-        this.minVal = minVal;
-    }
-}
 class MinStack {
    
-    Stack<Pair> s = new Stack<>();
+    Stack<Long> s = new Stack<>();
+    long minVal = Long.MAX_VALUE;
 
     public MinStack() {
         
     }
     
     public void push(int value) {
+        long val = value;
+
         if(s.isEmpty()){
-            s.push(new Pair(value,value));
+            s.push(val);
+            minVal = val;
+        }
+        else if(val < minVal){
+            s.push(2*val-minVal);
+            minVal = val;
         }else{
-        int minVal = Math.min(value, s.peek().minVal);
-        s.push(new Pair(value, minVal));
-        } 
-    }
-    
-    public void pop() {
-        s.pop();
+            s.push(val);
+        }
         
     }
     
+    public void pop() {
+        if(s.peek() < minVal){
+            minVal = 2*minVal-s.peek();
+        }
+        s.pop();
+    }
+    
     public int top() {
-        return s.peek().val;
+        if(s.peek() < minVal){
+            return (int)minVal;
+        }else{
+            return s.peek().intValue();
+        }
         
     }
     
     public int getMin() {
-        return s.peek().minVal;
+        return (int)minVal;
         
     }
 }
@@ -42,7 +48,7 @@ class MinStack {
 /**
  * Your MinStack object will be instantiated and called as such:
  * MinStack obj = new MinStack();
- * obj.push(value);
+ * obj.push(val);
  * obj.pop();
  * int param_3 = obj.top();
  * int param_4 = obj.getMin();
