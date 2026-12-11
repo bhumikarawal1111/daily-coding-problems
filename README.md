@@ -202,6 +202,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0145-binary-tree-postorder-traversal) |
+| [0155-min-stack](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
@@ -370,5 +371,6 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
