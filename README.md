@@ -91,6 +91,7 @@
 | [0217-contains-duplicate](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0349-intersection-of-two-arrays) |
+| [0387-first-unique-character-in-a-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1207-unique-number-of-occurrences) |
@@ -118,6 +119,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0387-first-unique-character-in-a-string) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -228,6 +230,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0257-binary-tree-paths](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0257-binary-tree-paths) |
+| [0387-first-unique-character-in-a-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0387-first-unique-character-in-a-string) |
 ## Backtracking
 |  |
 | ------- |
@@ -355,6 +358,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0225-implement-stack-using-queues) |
 | [0239-sliding-window-maximum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0239-sliding-window-maximum) |
+| [0387-first-unique-character-in-a-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [2073-time-needed-to-buy-tickets](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/2073-time-needed-to-buy-tickets) |
 ## Monotonic Queue
 |  |
