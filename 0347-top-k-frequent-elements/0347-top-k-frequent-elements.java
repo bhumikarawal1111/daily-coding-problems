@@ -1,4 +1,4 @@
-public class Priority implements Comparable<Priority>{
+class Priority implements Comparable<Priority>{
     int el;
     int freq;
     Priority(int el, int freq){
