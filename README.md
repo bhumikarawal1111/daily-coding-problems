@@ -77,6 +77,7 @@
 | [0875-koko-eating-bananas](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0973-k-closest-points-to-origin) |
+| [0994-rotting-oranges](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0994-rotting-oranges) |
 | [1207-unique-number-of-occurrences](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1207-unique-number-of-occurrences) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1480-running-sum-of-1d-array) |
@@ -231,6 +232,7 @@
 | [0048-rotate-image](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0064-minimum-path-sum) |
+| [0994-rotting-oranges](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0994-rotting-oranges) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## String
 |  |
@@ -308,6 +310,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0226-invert-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0226-invert-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0994-rotting-oranges](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1971-find-if-path-exists-in-graph) |
 ## DP on Trees
 |  |
