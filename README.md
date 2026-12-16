@@ -29,6 +29,7 @@
 | [0101-symmetric-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -64,6 +65,7 @@
 | [0136-single-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0238-product-of-array-except-self) |
@@ -233,6 +235,7 @@
 | [0048-rotate-image](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0064-minimum-path-sum) |
+| [0200-number-of-islands](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0994-rotting-oranges) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## String
@@ -309,6 +312,7 @@
 | [0101-symmetric-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0200-number-of-islands](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0547-number-of-provinces) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -380,6 +384,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
