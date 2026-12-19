@@ -186,6 +186,7 @@
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0347-top-k-frequent-elements) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0973-k-closest-points-to-origin) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -278,6 +279,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0700-search-in-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1382-balance-a-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1382-balance-a-binary-search-tree) |
 ## String Matching
@@ -304,6 +306,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0572-subtree-of-another-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0700-search-in-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1382-balance-a-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1382-balance-a-binary-search-tree) |
 ## Hash Function
@@ -346,6 +349,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0700-search-in-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1382-balance-a-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1382-balance-a-binary-search-tree) |
 ## Ternary Search
@@ -407,6 +411,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0225-implement-stack-using-queues) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Topological Sort
 |  |
 | ------- |
@@ -416,4 +421,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0207-course-schedule) |
+## Data Stream
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
