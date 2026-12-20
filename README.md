@@ -76,6 +76,7 @@
 | [0287-find-the-duplicate-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0560-subarray-sum-equals-k) |
@@ -124,6 +125,7 @@
 | [0217-contains-duplicate](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0455-assign-cookies) |
 | [0912-sort-an-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0973-k-closest-points-to-origin) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -157,6 +159,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0455-assign-cookies) |
 ## Binary Search
 |  |
 | ------- |
@@ -211,6 +214,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0455-assign-cookies) |
 | [1382-balance-a-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1382-balance-a-binary-search-tree) |
 ## Stack
 |  |
@@ -425,4 +429,8 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0703-kth-largest-element-in-a-stream) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
