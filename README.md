@@ -225,6 +225,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
@@ -275,6 +276,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0173-binary-search-tree-iterator) |
 | [0226-invert-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -302,6 +304,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0173-binary-search-tree-iterator) |
 | [0226-invert-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -350,6 +353,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0173-binary-search-tree-iterator](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0700-search-in-a-binary-search-tree) |
@@ -414,6 +418,7 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0225-implement-stack-using-queues) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Topological Sort
@@ -433,4 +438,8 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0455-assign-cookies) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
