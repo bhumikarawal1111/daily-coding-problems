@@ -43,6 +43,7 @@
 | [0572-subtree-of-another-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0572-subtree-of-another-tree) |
 | [0733-flood-fill](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0797-all-paths-from-source-to-target) |
 | [1382-balance-a-binary-search-tree](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1382-balance-a-binary-search-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1971-find-if-path-exists-in-graph) |
@@ -148,6 +149,7 @@
 | [0053-maximum-subarray](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0064-minimum-path-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Two Pointers
 |  |
 | ------- |
@@ -191,6 +193,7 @@
 | [0239-sliding-window-maximum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0347-top-k-frequent-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0912-sort-an-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0973-k-closest-points-to-origin) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -336,6 +339,7 @@
 | [0547-number-of-provinces](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0994-rotting-oranges](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1971-find-if-path-exists-in-graph) |
@@ -416,6 +420,7 @@
 | [0207-course-schedule](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0547-number-of-provinces) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0797-all-paths-from-source-to-target) |
 | [1971-find-if-path-exists-in-graph](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1971-find-if-path-exists-in-graph) |
 ## Design
@@ -447,4 +452,8 @@
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0173-binary-search-tree-iterator) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
