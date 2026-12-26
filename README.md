@@ -184,6 +184,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0054-spiral-matrix) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1920-build-array-from-permutation](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1929-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/2073-time-needed-to-buy-tickets) |
@@ -232,6 +233,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0225-implement-stack-using-queues) |
 | [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -259,6 +261,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0257-binary-tree-paths](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0387-first-unique-character-in-a-string) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Backtracking
 |  |
 | ------- |
