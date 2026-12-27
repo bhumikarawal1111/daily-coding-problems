@@ -14,6 +14,7 @@
 | [0002-add-two-numbers](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0070-climbing-stairs) |
 | [0973-k-closest-points-to-origin](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0973-k-closest-points-to-origin) |
 ## Recursion
 |  |
@@ -148,6 +149,7 @@
 | [0042-trapping-rain-water](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Two Pointers
@@ -459,4 +461,8 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0787-cheapest-flights-within-k-stops) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
