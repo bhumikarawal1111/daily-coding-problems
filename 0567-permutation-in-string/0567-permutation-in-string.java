@@ -1,5 +1,12 @@
 class Solution {
-
+    public boolean isFreqSame(int freq[], int winFreq[]){
+        for(int i=0; i<26; i++ ){
+            if(freq[i] != winFreq[i]){
+                return false;
+            }
+        }
+        return true;
+    }
     public boolean checkInclusion(String s1, String s2) {
         int freq[] = new int[26];
         for(int i=0; i<s1.length(); i++){
@@ -17,9 +24,9 @@ class Solution {
                 winIdx++; idx++;
             }
 
-            if(Arrays.equals(freq, winFreq)){
+            if(isFreqSame(freq, winFreq)){
                 return true;
-            } //found
+            }
         }
         return false;
     }
