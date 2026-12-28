@@ -110,6 +110,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0567-permutation-in-string) |
 | [1207-unique-number-of-occurrences](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1207-unique-number-of-occurrences) |
 ## Divide and Conquer
 |  |
@@ -167,6 +168,7 @@
 | [0287-find-the-duplicate-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0455-assign-cookies) |
+| [0567-permutation-in-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0567-permutation-in-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -250,6 +252,7 @@
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0239-sliding-window-maximum) |
+| [0567-permutation-in-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0567-permutation-in-string) |
 ## Matrix
 |  |
 | ------- |
@@ -266,6 +269,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0257-binary-tree-paths](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0387-first-unique-character-in-a-string) |
+| [0567-permutation-in-string](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/bhumikarawal1111/daily-coding-problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Backtracking
 |  |
